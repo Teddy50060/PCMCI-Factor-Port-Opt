@@ -1,0 +1,18 @@
+PCMCI CAUSALITY ANALYSIS SUMMARY
+================================================================================
+
+Stocks with causal factors: 641 / 1,000 (64.1%)
+Total causal links found: 51199
+Average causal strength: 0.019
+
+Top 10 most common factors:
+  1. pb_ratio: 2564 stocks
+  2. bm_ratio: 2564 stocks
+  3. momentum_12m: 2564 stocks
+  4. log_market_cap: 2564 stocks
+  5. earnings_quality: 2564 stocks
+  6. cash_to_assets: 2564 stocks
+  7. current_ratio: 2564 stocks
+  8. lt_debt_ratio: 2564 stocks
+  9. debt_to_equity: 2564 stocks
+  10. capex_to_assets: 2564 stocks

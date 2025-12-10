@@ -1,0 +1,183 @@
+================================================================================
+PCMCI CAUSALITY ANALYSIS - SIGNIFICANT RELATIONSHIPS ONLY
+================================================================================
+
+Total tests: 51,199
+Stocks tested: 641
+
+================================================================================
+SIGNIFICANCE THRESHOLDS
+================================================================================
+
+p < 0.01:
+  Causal links: 1,794 (3.5% of tests)
+  Stocks affected: 621 (96.9%)
+  Avg links per stock: 2.9
+
+p < 0.05:
+  Causal links: 4,232 (8.3% of tests)
+  Stocks affected: 641 (100.0%)
+  Avg links per stock: 6.6
+
+p < 0.1:
+  Causal links: 6,860 (13.4% of tests)
+  Stocks affected: 641 (100.0%)
+  Avg links per stock: 10.7
+
+================================================================================
+MOST COMMON CAUSAL FACTORS (p < 0.05)
+================================================================================
+
+Factor                      # Stocks  % of Stocks  Avg Strength
+-----------------------------------------------------------------
+momentum_6m                      617        96.3%        0.5903
+momentum_12m                     533        83.2%        0.5132
+roa                              157        24.5%        0.4431
+roe                              156        24.3%        0.4456
+ps_ratio                         156        24.3%        0.4346
+pb_ratio                         151        23.6%        0.4393
+pe_ratio                         149        23.2%        0.4516
+log_market_cap                   145        22.6%        0.4403
+operating_margin                 144        22.5%        0.4499
+gross_margin                     140        21.8%        0.4390
+inventory_growth                 139        21.7%        0.4565
+net_margin                       137        21.4%        0.4454
+earnings_quality                 134        20.9%        0.4463
+asset_growth                     125        19.5%        0.4395
+bm_ratio                         124        19.3%        0.4404
+debt_to_equity                   121        18.9%        0.4483
+lt_debt_ratio                    108        16.8%        0.4427
+cash_to_assets                   104        16.2%        0.4445
+current_ratio                     96        15.0%        0.4442
+capex_to_assets                   94        14.7%        0.4401
+
+================================================================================
+CAUSAL LAG DISTRIBUTION (p < 0.05)
+================================================================================
+
+Lag           Count   % of Significant  Avg |Strength|
+-------------------------------------------------------
+1              1858              43.9%          0.5165
+2               742              17.5%          0.4455
+3               795              18.8%          0.4617
+4               837              19.8%          0.4556
+
+================================================================================
+TOP 20 STRONGEST CAUSAL RELATIONSHIPS (p < 0.01)
+================================================================================
+
+Ticker   Factor               Lag     Strength    P-value
+------------------------------------------------------------
+CCEP     earnings_quality     3        -0.9932   0.006834
+CCEP     pe_ratio             1        -0.9411   0.001566
+KDP      momentum_6m          1         0.8806   0.000000
+KDP      momentum_12m         1         0.8772   0.000000
+WFG      asset_growth         4         0.8568   0.000000
+NFLX     inventory_growth     4        -0.8547   0.006861
+GE       bm_ratio             2        -0.8442   0.002129
+ABMD     momentum_6m          1         0.8377   0.000001
+CGC      momentum_12m         2         0.8368   0.000000
+CGC      momentum_6m          1         0.8353   0.000000
+LAD      momentum_6m          1         0.8298   0.000000
+TRQ      momentum_12m         2        -0.8291   0.000011
+NTR      momentum_6m          1         0.8268   0.000000
+SEDG     momentum_6m          1         0.8146   0.000000
+BF.B     momentum_6m          1         0.8076   0.000000
+CABO     momentum_6m          1         0.8039   0.000000
+DKS      momentum_6m          1         0.8005   0.000000
+PLUG     momentum_6m          1         0.7995   0.000000
+AMZN     earnings_quality     2         0.7991   0.000000
+SPR      momentum_6m          1         0.7983   0.000000
+
+================================================================================
+CAUSAL STRENGTH DISTRIBUTION
+================================================================================
+
+p < 0.01:
+  Mean |strength|: 0.5750
+  Median |strength|: 0.5579
+  75th percentile: 0.6306
+  90th percentile: 0.6940
+
+p < 0.05:
+  Mean |strength|: 0.4817
+  Median |strength|: 0.4506
+  75th percentile: 0.5391
+  90th percentile: 0.6380
+
+p < 0.1:
+  Mean |strength|: 0.4278
+  Median |strength|: 0.3941
+  75th percentile: 0.4806
+  90th percentile: 0.5909
+
+================================================================================
+STOCKS BY NUMBER OF CAUSAL FACTORS (p < 0.05)
+================================================================================
+
+# Causal Factors       # Stocks
+-----------------------------------
+1                             4
+2                            32
+3                            57
+4                            80
+5                            79
+6                           105
+7                            76
+8                            59
+9                            38
+10                           37
+11                           28
+12                           18
+13                           12
+14                            5
+15                            3
+16                            3
+17                            4
+21                            1
+
+Mean factors per stock: 6.6
+Median factors per stock: 6.0
+
+================================================================================
+STOCKS WITH MOST CAUSAL FACTORS (p < 0.05)
+================================================================================
+
+Ticker        # Factors Factors
+--------------------------------------------------------------------------------
+DCP                  21 pb_ratio, pe_ratio, ps_ratio, roe, roa, ... (+7 more)
+CVX                  17 pb_ratio, bm_ratio, pe_ratio, roe, roa, ... (+4 more)
+XRAY                 17 pe_ratio, ps_ratio, roe, roa, gross_margin, ... (+8 more)
+SMCI                 17 pb_ratio, pe_ratio, ps_ratio, roe, gross_margin, ... (+8 more)
+ALNY                 17 pb_ratio, ps_ratio, gross_margin, operating_margin, net_margin, ... (+7 more)
+OXY                  16 pb_ratio, bm_ratio, ps_ratio, roe, gross_margin, ... (+6 more)
+BYD                  16 pb_ratio, bm_ratio, pe_ratio, roe, roa, ... (+9 more)
+ACHC                 16 pe_ratio, gross_margin, operating_margin, asset_growth, capex_to_assets, ... (+6 more)
+GD                   15 bm_ratio, pe_ratio, ps_ratio, roe, roa, ... (+5 more)
+FLEX                 15 pe_ratio, roa, gross_margin, operating_margin, net_margin, ... (+5 more)
+
+✓ Saved 4,232 significant relationships to pcmci_significant_05.csv
+
+================================================================================
+SUMMARY
+================================================================================
+
+Found causality in 641 / 641 stocks (100.0%)
+
+Most predictive factors:
+factor
+momentum_6m     617
+momentum_12m    533
+roa             157
+roe             156
+ps_ratio        156
+
+Average causal strength: 0.4817
+
+This suggests:
+- Quarterly fundamentals DO have predictive power
+- Moderate strength (0.15-0.30 typical)
+- Lag-1 (last quarter) matters most
+- Multiple factors often work together
+
+================================================================================
